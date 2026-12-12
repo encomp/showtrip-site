@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<link rel="icon" href="{{ '/assets/mark.svg' | relative_url }}">
+<style>
+/* Manrope, served from this site: the page loads nothing from anyone else. */
+@font-face { font-family: Manrope; src: url("{{ '/assets/manrope_regular.ttf' | relative_url }}"); font-weight: 400; }
+@font-face { font-family: Manrope; src: url("{{ '/assets/manrope_bold.ttf' | relative_url }}"); font-weight: 700; }
+:root { --teal: #00696B; --coral: #E8613F; --ink: #161D1D; --muted: #3F4948; --bg: #F4FBFA; }
+@media (prefers-color-scheme: dark) { :root { --teal: #4CD9D9; --coral: #FF8A6B; --ink: #DDE4E3; --muted: #BEC9C8; --bg: #0E1515; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 Manrope, system-ui, sans-serif; }
+header { background: #00696B; padding: 20px; }
+header a { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; font-weight: 700; font-size: 22px; max-width: 720px; margin: 0 auto; }
+header img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 0 0 2px rgba(255,255,255,.25); }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+h1 { font-weight: 700; font-size: 32px; line-height: 1.2; color: var(--teal); }
+h2 { font-weight: 700; font-size: 21px; margin-top: 32px; }
+a { color: var(--teal); }
+strong { font-weight: 700; }
+footer { max-width: 720px; margin: 0 auto; padding: 0 20px 32px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<header><a href="{{ '/' | relative_url }}"><img src="{{ '/assets/mark.svg' | relative_url }}" alt="">Showtrip</a></header>
+<main>{{ content }}</main>
+<footer><a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/terms/' | relative_url }}">Terms</a> · senalflow@gmail.com</footer>
+</body>
+</html>
